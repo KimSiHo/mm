@@ -194,3 +194,10 @@ sphinx_*/
 
 # bc language scripts (not LLVM bitcode)
 !kernel/time/timeconst.bc
+tools/mm/page_owner_filter
+tools/testing/selftests/alloc_tag/allocinfo_ioctl_test
+tools/testing/selftests/exec/binfmt_misc_disabled
+tools/testing/selftests/exec/binfmt_misc_selfpin
+tools/testing/selftests/filesystems/fscontext_ns/fscontext_ns_test
+tools/testing/selftests/membarrier/membarrier_rseq_stress
+tools/testing/selftests/test/demo

@@ -114,6 +114,7 @@ int check_compaction(unsigned long mem_free, unsigned long hugepage_size)
 	compaction_index = mem_free/(nr_hugepages * hugepage_size);
 
 	ksft_print_msg("Number of huge pages allocated = %lu\n", nr_hugepages);
+	ksft_print_msg("compaction index = %d\n", compaction_index);
 
 	if (compaction_index > 3) {
 		ksft_print_msg("ERROR: Less than 1/%d of memory is available\n"

@@ -1272,7 +1272,7 @@ static inline bool xa_is_node(const void *entry)
 
 /* Private */
 static inline void *xa_mk_sibling(unsigned int offset)
-{
+{k
 	return xa_mk_internal(offset);
 }
 
